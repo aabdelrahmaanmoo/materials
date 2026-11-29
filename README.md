@@ -1,31 +1,24 @@
 # Materials
 
-Course materials platform for 4th-year students, Department of Agricultural Engineering. Lectures, sections and textbooks for every subject, organized by specialization and built for phones.
-
-This repository hosts the public showcase page and a short link to the app. The app itself runs on Google Apps Script with Google Drive as storage.
+Public pages of Materials: the study platform for students, built as a student initiative (not an official source). The platform itself is a separate private repo (`materials-v2`) running on Cloudflare.
 
 ## Links
 
 | Page | URL |
 |---|---|
-| Showcase | `https://aabdelrahmaanmoo.github.io/materials/` |
-| App (short link) | `https://aabdelrahmaanmoo.github.io/materials/app/` |
-| Admin guide | `https://aabdelrahmaanmoo.github.io/materials/guide/` |
+| Landing | `https://aabdelrahmaanmoo.github.io/materials/` |
+| Guide | `https://aabdelrahmaanmoo.github.io/materials/guide/` |
+| Platform (short link) | `https://aabdelrahmaanmoo.github.io/materials/app/` → `https://materials.aabdelrahmaanmoo.workers.dev/` |
 
-## Structure
+## Files
 
 | File | Purpose |
 |---|---|
-| `index.html` | Showcase page (Arabic, RTL): features, how to join, home-screen shortcut, FAQ |
-| `app/index.html` | Redirects to the Apps Script web app |
-| `guide/index.html` | Admin guide (Arabic, RTL): approvals, uploads, subjects, sync, troubleshooting |
+| `index.html` | Landing (Arabic, RTL): what it is, features, how to join, install, vision, FAQ |
+| `guide/index.html` | Guide (Arabic, RTL) for students, admins, admins' managers and the owner |
+| `app/index.html` | Redirects to the platform |
 
 ## Brand
 
-- Wordmark: `Materials` in Cairo 900 with a 3px offset shadow.
-- Colors: forest `#0E4A2C` and lime `#D7F23B`; neutrals tinted green.
-- Light and dark themes follow the device setting.
-
-## Support
-
-Support, complaints and suggestions: WhatsApp `+20 101 578 5924`.
+- Wordmark `Materials` in Cairo 900 with an offset shadow; forest `#0E4A2C` and lime `#D7F23B`, neutrals tinted green.
+- Light and dark follow the device. Digits are Western (0–9).
