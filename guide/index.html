@@ -54,6 +54,11 @@
   .toc a { display:block; padding:16px; border-radius:16px; background:var(--surface); border:1px solid var(--line); text-decoration:none; color:var(--ink); }
   .toc b { display:block; font-size:18px; }
   .toc span { color:var(--soft); font-size:14.5px; }
+  .home { font-weight:700; font-size:14px; text-decoration:none; color:var(--ink); padding:6px 12px; border-radius:999px; background:var(--tint); }
+  .toc a[aria-selected="true"] { border-color:var(--brand); box-shadow:inset 0 0 0 1px var(--brand); }
+  .toc a[aria-selected="true"] b { color:var(--brand); }
+  .role[hidden] { display:none; }
+  .role > h2:first-child { margin-top:40px; }
   footer { margin-top:64px; padding-block:32px; border-top:1px solid var(--line); color:var(--soft); font-size:15px; }
   @media (max-width: 560px) { .toc { grid-template-columns:minmax(0, 1fr); } .roles { display:none; } }
 </style>
@@ -62,22 +67,23 @@
 <header>
   <div class="wrap">
     <a class="mark" href="../">Materials</a>
-    <nav class="roles"><a href="#student">الطالب</a><a href="#admin">الأدمن</a><a href="#manager">مسؤول الأدمنز</a><a href="#owner">المالك</a></nav>
+    <a class="home" href="../">الصفحة الرئيسية</a>
   </div>
 </header>
 
 <main class="wrap">
   <h1>دليل المنصة</h1>
-  <p class="lead">كل حاجة في المنصة، خطوة بخطوة. اختار دورك.</p>
-  <ul class="toc">
-    <li><a href="#student"><b>الطالب</b><span>الدخول، والمذاكرة، ومن غير نت، والمواعيد، وحسابي</span></a></li>
-    <li><a href="#admin"><b>الأدمن</b><span>الطلبات والتفعيل، والطلاب، والمحتوى والرفع، والجروبات، والمواعيد</span></a></li>
-    <li><a href="#manager"><b>مسؤول الأدمنز</b><span>إضافة أدمنز ومسؤولياتهم، والإيقاف، والباسوورد</span></a></li>
-    <li><a href="#owner"><b>المالك</b><span>المتابعة، والفرق، والناس، والقواعد، والسجل، والسنة الدراسية</span></a></li>
+  <p class="lead">اختار دورك، وهيظهرلك الدليل بتاعه بس.</p>
+  <ul class="toc" role="tablist">
+    <li><a href="#student" role="tab" data-tab="student"><b>الطالب</b><span>الدخول، والمذاكرة، ومن غير نت، والمواعيد، وحسابي</span></a></li>
+    <li><a href="#admin" role="tab" data-tab="admin"><b>الأدمن</b><span>الطلبات والتفعيل، والطلاب، والمحتوى والرفع، والجروبات، والمواعيد</span></a></li>
+    <li><a href="#manager" role="tab" data-tab="manager"><b>مسؤول الأدمنز</b><span>إضافة أدمنز ومسؤولياتهم، والإيقاف، والباسوورد</span></a></li>
+    <li><a href="#owner" role="tab" data-tab="owner"><b>المالك</b><span>المتابعة، والفرق، والناس، والقواعد، والسجل، والسنة الدراسية</span></a></li>
   </ul>
 
+  <section class="role" id="student" data-role="student">
   <!-- ===================== Student ===================== -->
-  <h2 id="student">الطالب</h2>
+  <h2>الطالب</h2>
   <p class="who">من أول ما تفتح اللينك لحد ما تذاكر.</p>
 
   <h3>أول مرة</h3>
@@ -126,8 +132,11 @@
     <li><b>تواصل معانا:</b> أدمنز فرقتك على واتساب، لأي شكوى أو اقتراح.</li>
   </ul>
 
+  </section>
+
+  <section class="role" id="admin" data-role="admin">
   <!-- ===================== Admin ===================== -->
-  <h2 id="admin">الأدمن</h2>
+  <h2>الأدمن</h2>
   <p class="who">بتدخل بـ <span class="ui">أدمن</span> في صفحة الدخول، باسم المستخدم والباسوورد. أول مرة بتغيّر الباسوورد المؤقت. لو مسؤول عن أكتر من فرقة، بتختار الفرقة من فوق، والاختيار بيتطبق على كل التابات.</p>
 
   <h3>مسؤوليتك</h3>
@@ -187,8 +196,11 @@
   <h3>بياناتي</h3>
   <p>من الرئيسية: اسمك، ورقمك اللي الطلبة بيكلموك عليه في «تواصل معانا»، وكلمة السر.</p>
 
+  </section>
+
+  <section class="role" id="manager" data-role="manager">
   <!-- ===================== Manager ===================== -->
-  <h2 id="manager">مسؤول الأدمنز</h2>
+  <h2>مسؤول الأدمنز</h2>
   <p class="who">مسؤول عن كلية كاملة، أو تخصص كامل جوه الكلية. صفحتك فيها مؤشرات اللي في مسؤوليتك، والأدمنز.</p>
   <ol>
     <li><span class="ui">أدمن جديد</span>: الاسم، واسم المستخدم، ورقم الموبايل.</li>
@@ -201,8 +213,11 @@
     <li>مسؤول التخصص بيضيف أدمنز لتخصصه بس.</li>
   </ul>
 
+  </section>
+
+  <section class="role" id="owner" data-role="owner">
   <!-- ===================== Owner ===================== -->
-  <h2 id="owner">المالك</h2>
+  <h2>المالك</h2>
   <p class="who">5 تابات تحت: المتابعة، والفرق، والناس، والقواعد، والسجل.</p>
 
   <div class="scroll">
@@ -231,10 +246,36 @@
     <li><b>الإشعارات مش بتوصل:</b> المتابعة ← الإشعارات ← جرّب.</li>
     <li><b>طالب مش عارف يدخل:</b> صفحته ← ابعت الكود تاني، أو خروج من كل الأجهزة، أو رجّعه لو موقوف.</li>
   </ul>
+  </section>
+
 </main>
 
 <footer>
   <div class="wrap"><a href="../">الصفحة الرئيسية</a> · <a href="https://materials.aabdelrahmaanmoo.workers.dev/">ادخل المنصة</a></div>
 </footer>
+<script>
+  // One role at a time: the chosen card shows its guide (#student, #admin, #manager, #owner).
+  (function () {
+    var ids = ['student', 'admin', 'manager', 'owner'];
+    function show() {
+      var id = location.hash.slice(1);
+      if (ids.indexOf(id) < 0) id = 'student';
+      ids.forEach(function (r) {
+        document.getElementById(r).hidden = r !== id;
+        document.querySelector('[data-tab="' + r + '"]').setAttribute('aria-selected', r === id ? 'true' : 'false');
+      });
+    }
+    document.querySelectorAll('[data-tab]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        history.replaceState(null, '', '#' + a.dataset.tab);
+        show();
+        document.getElementById(a.dataset.tab).scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+    window.addEventListener('hashchange', show);
+    show();
+  })();
+</script>
 </body>
 </html>
