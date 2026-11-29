@@ -2,6 +2,8 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="only dark">
+<meta name="darkreader-lock">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>دليل Materials</title>
 <meta name="description" content="دليل منصة Materials: للطالب، وللأدمن، ولمسؤول الأدمنز، وللمالك.">
@@ -11,20 +13,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <style>
+  /* Brand: always dark, forest + lime (same as the landing) */
   :root {
     --forest:#0E4A2C; --lime:#D7F23B;
-    --paper:#F6F8F2; --surface:#FFFFFF; --tint:#EEF2E7; --line:#E1E6DC;
-    --ink:#13201A; --soft:#5D6B63;
-    --brand:var(--forest); --glow:var(--lime); --primary:var(--forest); --on-primary:var(--lime);
-    color-scheme:light;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --paper:#0E1411; --surface:#151D19; --tint:#1C2621; --line:#25302A;
-      --ink:#E7EEE9; --soft:#97A59C;
-      --brand:var(--lime); --glow:var(--forest); --primary:var(--lime); --on-primary:#0E2A1A;
-      color-scheme:dark;
-    }
+    --paper:#0E1411; --surface:#151D19; --tint:#1C2621; --line:#25302A;
+    --ink:#E7EEE9; --soft:#97A59C;
+    --brand:var(--lime); --glow:var(--forest); --primary:var(--lime); --on-primary:#0E2A1A;
+    color-scheme:only dark;
   }
   * { box-sizing:border-box; }
   html { scroll-behavior:smooth; scroll-padding-top:76px; }
