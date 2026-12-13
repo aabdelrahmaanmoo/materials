@@ -232,6 +232,16 @@
   /* Notice: always open, so nothing moves */
   .note { margin-top:22px; max-width:52ch; padding:12px 16px; border-radius:16px; background:var(--tint); border-inline-start:4px solid var(--brand); font-size:15px; line-height:1.8; color:var(--soft); }
   .note b { display:block; color:var(--ink); font-size:16px; font-weight:800; margin-bottom:2px; }
+
+  /* One column (phones and tablets): the hero centres itself */
+  @media (max-width: 860px) {
+    .hero .wrap > div:first-child { text-align:center; display:grid; justify-items:center; }
+    .hero .wordmark { text-align:center; }
+    .hero .intro { margin-inline:auto; }
+    .hero .actions { justify-content:center; }
+    .note { margin-inline:auto; text-align:start; }
+  }
+  @media (max-width: 560px) { .hero .actions { width:100%; } }
 </style>
 </head>
 <body>
