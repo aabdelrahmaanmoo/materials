@@ -6,290 +6,202 @@
 <meta name="darkreader-lock">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>دليل Materials</title>
-<meta name="description" content="دليل منصة Materials بالصور: للطالب، وللأدمن، ولمسؤول الأدمنز.">
+<meta name="description" content="دليل Materials خطوة بخطوة بالصور: للطالب، وللأدمن، ولمسؤول الأدمنز.">
 <meta name="theme-color" content="#0E4A2C">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1000 1000%22%3E%3Crect width=%221000%22 height=%221000%22 fill=%22%230E1411%22/%3E%3Cpath transform=%22translate(229.9 748.7) scale(0.6795)%22 fill=%22%230E4A2C%22 d=%22M49 0V-677H323L425 -306L520 -677H801V0H623V-438H610L503 -13H346L240 -438H227V0Z%22/%3E%3Cpath transform=%22translate(192.5 711.3) scale(0.6795)%22 fill=%22%23D7F23B%22 d=%22M49 0V-677H323L425 -306L520 -677H801V0H623V-438H610L503 -13H346L240 -438H227V0Z%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <style>
-  /* Brand: always dark, forest + lime (same as the landing) */
-  :root {
-    --forest:#0E4A2C; --lime:#D7F23B;
-    --paper:#0E1411; --surface:#151D19; --tint:#1C2621; --line:#25302A;
-    --ink:#E7EEE9; --soft:#97A59C;
-    --brand:var(--lime); --glow:var(--forest); --primary:var(--lime); --on-primary:#0E2A1A;
-    color-scheme:only dark;
-  }
+  :root { --forest:#0E4A2C; --lime:#D7F23B; --paper:#0E1411; --surface:#151D19; --tint:#1C2621; --line:#25302A; --ink:#E7EEE9; --soft:#97A59C; --brand:var(--lime); --glow:var(--forest); --primary:var(--lime); --on-primary:#0E2A1A; color-scheme:only dark; }
   * { box-sizing:border-box; }
-  html { scroll-behavior:smooth; scroll-padding-top:76px; }
+  html { scroll-behavior:smooth; scroll-padding-top:120px; }
   body { margin:0; background:var(--paper); color:var(--ink); font-family:"Cairo", system-ui, sans-serif; font-size:17px; line-height:1.8; }
   a { color:var(--primary); }
   :focus-visible { outline:3px solid var(--primary); outline-offset:3px; border-radius:8px; }
-  .wrap { max-width:860px; margin:0 auto; padding-inline:max(20px, env(safe-area-inset-left, 0px)) max(20px, env(safe-area-inset-right, 0px)); }
-
-  header { position:sticky; top:0; z-index:5; background:var(--paper); border-bottom:1px solid var(--line); }
-  header .wrap { display:flex; align-items:center; justify-content:space-between; gap:12px; padding-block:12px; }
+  .wrap { max-width:900px; margin:0 auto; padding-inline:max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px)); }
+  header { position:sticky; top:0; z-index:5; background:color-mix(in srgb, var(--paper) 88%, transparent); -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px); border-bottom:1px solid var(--line); }
+  .bar { display:flex; align-items:center; justify-content:space-between; gap:12px; padding-block:10px; }
   .mark { font-weight:900; font-size:22px; color:var(--brand); text-shadow:2px 2px 0 var(--glow); text-decoration:none; direction:ltr; }
-  .roles { display:flex; gap:6px; overflow-x:auto; }
-  .roles a { flex:none; text-decoration:none; color:var(--ink); font-weight:700; font-size:14px; padding:6px 12px; border-radius:999px; background:var(--tint); }
-
-  h1 { font-size:clamp(28px, 5vw, 40px); font-weight:900; line-height:1.3; margin:40px 0 8px; }
-  .lead { color:var(--soft); margin:0 0 24px; max-width:62ch; }
-  h2 { font-size:clamp(24px, 4vw, 30px); font-weight:900; margin:56px 0 4px; padding-top:8px; border-top:3px solid var(--brand); }
-  .who { color:var(--soft); margin:0 0 20px; }
-  h3 { font-size:19px; font-weight:800; margin:28px 0 8px; }
-  p { margin:0 0 12px; }
-  ol, ul { margin:0 0 14px; padding-inline-start:24px; }
-  li { margin-bottom:6px; }
-  b { font-weight:800; }
-  .ui { display:inline-block; padding:0 8px; border-radius:6px; background:var(--tint); font-weight:700; font-size:15px; }
-  .tip { padding:12px 16px; border-radius:14px; background:var(--tint); border-inline-start:4px solid var(--brand); margin:0 0 14px; font-size:15.5px; }
-  .warn { border-inline-start-color:#B3261E; }
-  table { width:100%; border-collapse:collapse; margin:0 0 16px; font-size:15.5px; }
-  th, td { text-align:start; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
-  th { color:var(--soft); font-weight:700; }
-  .scroll { overflow-x:auto; }
-  .toc { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:12px; margin:0 0 8px; padding:0; list-style:none; }
-  .toc a { display:block; padding:16px; border-radius:16px; background:var(--surface); border:1px solid var(--line); text-decoration:none; color:var(--ink); }
-  .toc b { display:block; font-size:18px; }
-  .toc span { color:var(--soft); font-size:14.5px; }
   .home { font-weight:700; font-size:14px; text-decoration:none; color:var(--ink); padding:6px 12px; border-radius:999px; background:var(--tint); }
-  .toc a[aria-selected="true"] { border-color:var(--brand); box-shadow:inset 0 0 0 1px var(--brand); }
-  .toc a[aria-selected="true"] b { color:var(--brand); }
+  .roles { display:flex; gap:6px; padding-bottom:10px; }
+  .roles a { flex:1; text-align:center; text-decoration:none; color:var(--soft); font-weight:800; font-size:15px; padding:8px 6px; border-radius:12px; background:var(--surface); border:1px solid var(--line); transition:background-color .2s, color .2s; }
+  .roles a[aria-selected="true"] { background:var(--primary); color:var(--on-primary); border-color:var(--primary); }
+  h1 { font-size:clamp(28px, 7vw, 40px); font-weight:900; line-height:1.25; margin:28px 0 4px; }
+  .lead { color:var(--soft); margin:0 0 8px; }
   .role[hidden] { display:none; }
-  .role > h2:first-child { margin-top:40px; }
-  footer { margin-top:64px; padding-block:32px; border-top:1px solid var(--line); color:var(--soft); font-size:15px; }
-  @media (max-width: 560px) { .toc { grid-template-columns:minmax(0, 1fr); } .roles { display:none; } }
-
-  /* Pictures: real screens in a phone frame; a row you swipe on the phone */
-  .shots { display:flex; gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; padding:8px 4px 18px; margin:6px -4px 10px; scrollbar-width:thin; }
-  .shots.one { justify-content:center; overflow:visible; }
-  .shot { flex:none; width:min(230px, 62vw); margin:0; scroll-snap-align:start; display:grid; gap:10px; }
-  .dev { border-radius:30px; padding:7px; background:#05080A; box-shadow:0 0 0 1.5px var(--line), 10px 10px 0 var(--forest); }
-  .dev img { display:block; width:100%; height:auto; border-radius:24px; }
-  .shot figcaption { font-size:14.5px; font-weight:700; color:var(--soft); text-align:center; line-height:1.5; }
-  .js .shot { opacity:0; transform:translateY(14px); transition:opacity .5s ease, transform .5s cubic-bezier(.2,.8,.2,1); }
-  .js .shot.in { opacity:1; transform:none; }
-  @media (min-width: 900px) { .shots { overflow:visible; flex-wrap:wrap; } }
-  @media (max-width: 560px) { .toc { grid-template-columns:minmax(0, 1fr); } }
+  .who { color:var(--soft); margin:4px 0 0; }
+  .part { font-size:14px; font-weight:800; color:var(--brand); letter-spacing:.2px; margin:36px 0 12px; display:flex; align-items:center; gap:10px; }
+  .part::after { content:""; flex:1; height:1px; background:var(--line); }
+  .step { display:grid; gap:16px; padding:18px; margin-bottom:14px; border-radius:20px; background:var(--surface); border:1px solid var(--line); }
+  .txt { position:relative; padding-inline-start:48px; }
+  .n { position:absolute; inset-inline-start:0; top:2px; width:36px; height:36px; border-radius:50%; display:grid; place-items:center; background:var(--primary); color:var(--on-primary); font-weight:900; font-size:16px; box-shadow:2px 2px 0 var(--forest); }
+  h4 { margin:0 0 4px; font-size:19px; font-weight:800; line-height:1.4; }
+  .txt p { margin:0; color:var(--soft); }
+  .ui { display:inline-block; padding:0 8px; border-radius:6px; background:var(--tint); color:var(--ink); font-weight:700; font-size:15px; }
+  .tip { margin-top:12px !important; padding:10px 14px; border-radius:12px; background:var(--tint); border-inline-start:4px solid var(--brand); font-size:15px; color:var(--ink) !important; }
+  .pics { display:flex; justify-content:center; gap:14px; }
+  .dev { width:min(240px, 64vw); border-radius:28px; padding:7px; background:#05080A; box-shadow:0 0 0 1.5px var(--line), 8px 8px 0 var(--forest); }
+  .two .dev { width:min(200px, 42vw); border-radius:24px; padding:6px; }
+  .dev img { display:block; width:100%; height:auto; border-radius:22px; }
+  .two .dev img { border-radius:18px; }
+  @media (min-width: 760px) {
+    .step:not(.text) { grid-template-columns:minmax(0, 1fr) auto; align-items:center; gap:28px; padding:24px; }
+    .dev { width:220px; } .two .dev { width:180px; }
+  }
+  footer { margin-top:48px; padding-block:28px 40px; border-top:1px solid var(--line); color:var(--soft); font-size:15px; }
+  .js .step { opacity:0; transform:translateY(16px); transition:opacity .5s ease, transform .5s cubic-bezier(.2,.8,.2,1); }
+  .js .step.in { opacity:1; transform:none; }
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <a class="mark" href="../">Materials</a>
-    <a class="home" href="../">الصفحة الرئيسية</a>
+    <div class="bar"><a class="mark" href="../">Materials</a><a class="home" href="../">الصفحة الرئيسية</a></div>
+    <nav class="roles" role="tablist" aria-label="الدور">
+      <a href="#student" role="tab" data-tab="student">الطالب</a><a href="#admin" role="tab" data-tab="admin">الأدمن</a><a href="#manager" role="tab" data-tab="manager">مسؤول الأدمنز</a>
+    </nav>
   </div>
 </header>
-
 <main class="wrap">
   <h1>دليل المنصة</h1>
-  <p class="lead">اختار دورك، وهيظهرلك الدليل بتاعه بس.</p>
-  <ul class="toc" role="tablist">
-    <li><a href="#student" role="tab" data-tab="student"><b>الطالب</b><span>الدخول، والمذاكرة، ومن غير نت، والمواعيد، وحسابي</span></a></li>
-    <li><a href="#admin" role="tab" data-tab="admin"><b>الأدمن</b><span>الطلبات والتفعيل، والطلاب، والمواد والرفع، والجروبات، والمواعيد</span></a></li>
-    <li><a href="#manager" role="tab" data-tab="manager"><b>مسؤول الأدمنز</b><span>إضافة أدمنز ومسؤولياتهم، والإيقاف، والباسوورد</span></a></li>
-  </ul>
+  <p class="lead">خطوة بخطوة، وكل خطوة معاها صورتها.</p>
 
   <section class="role" id="student" data-role="student">
-  <!-- ===================== Student ===================== -->
-  <h2>الطالب</h2>
-  <p class="who">من أول ما تفتح اللينك لحد ما تذاكر.</p>
-
-  <h3>أول مرة</h3>
-  <ol>
-    <li><b>ثبّت التطبيق:</b> أول ما تفتح المنصة هيطلعلك <span class="ui">ثبّت التطبيق</span>. على أندرويد أول ضغطة بتفتح رسالة التثبيت. على الآيفون: زرار المشاركة ← «إضافة إلى الشاشة الرئيسية».</li>
-    <li><b>اطلب كود:</b> <span class="ui">معنديش كود، اطلب كود</span>، واكتب اسمك الثلاثي ورقم موبايلك، واختار جامعتك، وكليتك، وفرقتك، وتخصصك لو فرقتك فيها تخصصات، والجروب لو فرقتك متقسمة جروبات.</li>
-    <li><b>استنى:</b> خلي الصفحة مفتوحة، وفعّل الإشعارات. أول ما الأدمن يفعّلك، الموبايل بيدخل لوحده، والكود بيوصلك في إشعار فيه زرار نسخ.</li>
-    <li><b>بعد كده:</b> بتفضل داخل. لو خرجت، ادخل بالكود من صفحة الدخول.</li>
-  </ol>
-  <p class="tip">معاك كود من المنصة القديمة؟ ادخل بيه زي ما هو.</p>
-
-  <div class="shots"><figure class="shot"><div class="dev"><img src="../img/s1-login.webp" alt="1. ثبّت التطبيق، وبعدين «اطلب كود»" width="585" height="1266" loading="lazy"></div><figcaption>1. ثبّت التطبيق، وبعدين «اطلب كود»</figcaption></figure><figure class="shot"><div class="dev"><img src="../img/s2-request.webp" alt="2. اكتب بياناتك وابعت الطلب" width="585" height="1266" loading="lazy"></div><figcaption>2. اكتب بياناتك وابعت الطلب</figcaption></figure><figure class="shot"><div class="dev"><img src="../img/s3-waiting.webp" alt="3. خلي الصفحة مفتوحة لحد التفعيل" width="585" height="1266" loading="lazy"></div><figcaption>3. خلي الصفحة مفتوحة لحد التفعيل</figcaption></figure></div>
-
-  <h3>الرئيسية</h3>
-  <ul>
-    <li><b>الإعلان:</b> بيطلعلك مرة، وبعدها يفضل شريط فوق.</li>
-    <li><b>المطلوب منك:</b> التاسكات اللي ما خلصتهاش والامتحانات القريبة، الأقرب الأول.</li>
-    <li><b>المواد:</b> مواد الترم، وتقدر تبدّل الترم من فوق. وفيه بحث باسم الملف أو المادة.</li>
-    <li><b>السنين اللي فاتت:</b> تحت خالص، ماتيريال فرقتك من السنين اللي فاتت، للقراية بس.</li>
-  </ul>
-
-  <div class="shots"><figure class="shot"><div class="dev"><img src="../img/s4-announce.webp" alt="الإعلان بيطلع مرة واحدة" width="585" height="1266" loading="lazy"></div><figcaption>الإعلان بيطلع مرة واحدة</figcaption></figure><figure class="shot"><div class="dev"><img src="../img/s5-home.webp" alt="المطلوب منك، الأقرب الأول" width="585" height="1266" loading="lazy"></div><figcaption>المطلوب منك، الأقرب الأول</figcaption></figure></div>
-
-  <h3>المادة والملف</h3>
-  <ul>
-    <li>كل مادة فيها تابات: المحاضرات، والسكاشن، وأي تاب تاني الأدمن ضافه. والفيديو بيبان جنب ملفه.</li>
-    <li><b>«جديد»</b> على أي ملف لسه نازل، و📌 بتنوّر لو فيه ملاحظة جديدة ما قريتهاش.</li>
-    <li>الملف بيفتح جوه المنصة باسمك عليه. فيه تكبير، وتنقل لصفحة معيّنة.</li>
-    <li>ملف فيه مشكلة؟ دوس <span class="ui">⚑</span> واختار المشكلة، والبلاغ يوصل لأدمنز فرقتك.</li>
-  </ul>
-
-  <div class="shots"><figure class="shot"><div class="dev"><img src="../img/s6-subject.webp" alt="كل مادة فيها تابات" width="585" height="1266" loading="lazy"></div><figcaption>كل مادة فيها تابات</figcaption></figure><figure class="shot"><div class="dev"><img src="../img/s7-viewer.webp" alt="الملف باسمك، و⚑ للبلاغ" width="585" height="1266" loading="lazy"></div><figcaption>الملف باسمك، و⚑ للبلاغ</figcaption></figure><figure class="shot"><div class="dev"><img src="../img/s8-report.webp" alt="اختار المشكلة" width="585" height="1266" loading="lazy"></div><figcaption>اختار المشكلة</figcaption></figure></div>
-
-  <h3>المذاكرة من غير نت</h3>
-  <ul>
-    <li>في التطبيق المتثبّت، أي ملف تفتحه بيتحفظ جوه التطبيق، وبعد كده يفتح من غير نت.</li>
-    <li>العلامة <span class="ui">☁✓</span> جنب الملف معناها إنه شغال من غير نت.</li>
-    <li>لو ما فتحتش المنصة بنت 30 يوم، الملفات المحفوظة بتتقفل لحد ما تفتح بنت مرة.</li>
-    <li>من <span class="ui">حسابي ← المذاكرة من غير نت</span> تشوف المساحة وتفضّيها.</li>
-  </ul>
-
-  <div class="shots one"><figure class="shot"><div class="dev"><img src="../img/s9-offline.webp" alt="العلامة دي: الملف شغال من غير نت" width="585" height="1266" loading="lazy"></div><figcaption>العلامة دي: الملف شغال من غير نت</figcaption></figure></div>
-
-  <h3>المواعيد</h3>
-  <ul>
-    <li>كل التاسكات والامتحانات: الجاية، واللي خلصتها، واللي عدّت.</li>
-    <li>خلّصت تاسك؟ <span class="ui">خلصته</span> من التاسك نفسه، أو من زرار <span class="ui">خلصته ✓</span> في الإشعار.</li>
-  </ul>
-
-  <div class="shots one"><figure class="shot"><div class="dev"><img src="../img/s10-schedule.webp" alt="الجاي، واللي خلصته، واللي عدّى" width="585" height="1266" loading="lazy"></div><figcaption>الجاي، واللي خلصته، واللي عدّى</figcaption></figure></div>
-
-  <h3>حسابي</h3>
-  <ul>
-    <li><b>بياناتي:</b> اسمك، ورقمك، وكليتك، وفرقتك، وتخصصك، وجروبك. محتاج تغيّر حاجة؟ <span class="ui">اطلب تعديل</span>، والأدمن بيوافق، ويوصلك إشعار.</li>
-    <li><b>الإشعارات:</b> تقفل أو تفتح كل نوع لوحده.</li>
-    <li><b>تواصل معانا:</b> أدمنز فرقتك على واتساب، لأي شكوى أو اقتراح.</li>
-  </ul>
-
-  <div class="shots"><figure class="shot"><div class="dev"><img src="../img/s11-account.webp" alt="«اطلب تعديل» لو بياناتك محتاجة تتغيّر" width="585" height="1266" loading="lazy"></div><figcaption>«اطلب تعديل» لو بياناتك محتاجة تتغيّر</figcaption></figure><figure class="shot"><div class="dev"><img src="../img/s11b-account.webp" alt="تواصل مع أدمنز فرقتك" width="585" height="1266" loading="lazy"></div><figcaption>تواصل مع أدمنز فرقتك</figcaption></figure></div>
-
+    <p class="who">من أول ما تفتح اللينك لحد ما تذاكر.</p>
+    <h3 class="part">أول مرة</h3>
+    <article class="step">
+      <div class="txt"><span class="n">1</span><h4>ثبّت التطبيق</h4><p>افتح المنصة ودوس <span class="ui">ثبّت</span>. على الآيفون: زرار المشاركة ← «إضافة إلى الشاشة الرئيسية». من غير التثبيت، الملفات ما بتشتغلش من غير نت.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/s1-login.webp" alt="صفحة الدخول وفيها زرار التثبيت" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <article class="step">
+      <div class="txt"><span class="n">2</span><h4>اطلب كود</h4><p>دوس <span class="ui">معنديش كود، اطلب كود</span>، واكتب اسمك الثلاثي ورقمك، واختار جامعتك وكليتك وفرقتك وتخصصك وجروبك.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/s2-request.webp" alt="فورم طلب الكود" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <article class="step">
+      <div class="txt"><span class="n">3</span><h4>استنى التفعيل</h4><p>خلي الصفحة مفتوحة وفعّل الإشعارات. أول ما أدمن فرقتك يفعّلك هتدخل لوحدك، والكود يوصلك في إشعار.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/s3-waiting.webp" alt="صفحة مستنيين التفعيل" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <h3 class="part">المذاكرة</h3>
+    <article class="step">
+      <div class="txt"><span class="n">4</span><h4>الرئيسية</h4><p>الإعلانات فوق، وتحتها <span class="ui">المطلوب منك</span> بالأقرب، وبعدها مواد الترم. تقدر تبدّل الترم، أو تدوّر باسم ملف أو مادة.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/s5-home.webp" alt="الرئيسية" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <article class="step">
+      <div class="txt"><span class="n">5</span><h4>المادة</h4><p>كل مادة فيها تابات: المحاضرات، والسكاشن، وأي تاب تاني. وعلامة «جديد» على أي ملف لسه نازل.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/s6-subject.webp" alt="صفحة المادة بالتابات" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <article class="step two">
+      <div class="txt"><span class="n">6</span><h4>الملف</h4><p>بيفتح جوه المنصة واسمك عليه، وفيه تكبير وتنقّل بين الصفحات. ملف فيه مشكلة؟ دوس <span class="ui">⚑</span> واختار المشكلة، والبلاغ يوصل لأدمنز فرقتك.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/s7-viewer.webp" alt="الملف مفتوح" width="585" height="1266" loading="lazy"></div><div class="dev"><img src="../img/s8-report.webp" alt="اختيار المشكلة" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <article class="step">
+      <div class="txt"><span class="n">7</span><h4>من غير نت</h4><p>أي ملف تفتحه مرة في التطبيق المتثبّت، يشتغل بعد كده من غير نت، والعلامة دي بتبان جنبه. لو ما فتحتش المنصة بنت 30 يوم، الملفات المحفوظة بتتقفل لحد ما تفتح بنت.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/s9-offline.webp" alt="علامة من غير نت جنب الملف" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <h3 class="part">مواعيدك وحسابك</h3>
+    <article class="step">
+      <div class="txt"><span class="n">8</span><h4>المواعيد</h4><p>التاسكات والامتحانات: الجاي، واللي خلصته، واللي عدّى. خلّصت تاسك؟ دوس <span class="ui">خلصته</span>.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/s10-schedule.webp" alt="صفحة المواعيد" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <article class="step">
+      <div class="txt"><span class="n">9</span><h4>حسابي</h4><p>بياناتك كلها هنا. محتاج تغيّر حاجة؟ <span class="ui">اطلب تعديل</span>، والأدمن يوافق، ويوصلك إشعار.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/s11-account.webp" alt="حسابي" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <article class="step">
+      <div class="txt"><span class="n">10</span><h4>تواصل معانا والإشعارات</h4><p>أدمنز فرقتك على واتساب لأي مشكلة أو اقتراح. والإشعارات تقفل أو تفتح كل نوع لوحده.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/s11b-account.webp" alt="الإشعارات وتواصل معانا" width="585" height="1266" loading="lazy"></div></div>
+    </article>
   </section>
-
   <section class="role" id="admin" data-role="admin">
-  <!-- ===================== Admin ===================== -->
-  <h2>الأدمن</h2>
-  <p class="who">بتدخل بـ <span class="ui">أدمن</span> في صفحة الدخول، باسم المستخدم والباسوورد. أول مرة بتغيّر الباسوورد المؤقت. لو مسؤول عن أكتر من فرقة، بتختار الفرقة من فوق، والاختيار بيتطبق على كل التابات.</p>
-
-  <h3>مسؤوليتك</h3>
-  <p>ممكن تكون مسؤول عن فرقة كاملة، أو تخصص في فرقة، أو تخصص بكل سنينه، وإنت بتشوف وتدير اللي في مسؤوليتك بس:</p>
-  <ul>
-    <li><b>أدمن الفرقة:</b> كل طلاب الفرقة وكل موادها، والإعلانات.</li>
-    <li><b>أدمن التخصص:</b> طلاب تخصصه، والمواد اللي تبع تخصصه، والمواد المشتركة مع تخصصات تانية. المادة الجديدة اللي يضيفها بتتربط بتخصصه لوحدها.</li>
-  </ul>
-
-  <h3>الرئيسية: محتاج منك</h3>
-  <p>كل حاجة مستنياك في مكان واحد: طلبات الأكواد، وطلبات تعديل البيانات، والمستنيين تفعيل، والبلاغات، والأكواد اللي ما اتستخدمتش، والطلبة اللي اتقفل حسابهم من كتر تغيير الجهاز. وتحتها مؤشرات فرقتك: نشطين النهارده، وآخر 7 أيام، ونسبة اللي فتحوا الأسبوع ده.</p>
-
-  <div class="shots one"><figure class="shot"><div class="dev"><img src="../img/a1-home.webp" alt="كل اللي مستنيك في مكان واحد" width="585" height="1266" loading="lazy"></div><figcaption>كل اللي مستنيك في مكان واحد</figcaption></figure></div>
-
-  <h3>الطلاب</h3>
-  <ol>
-    <li><b>الطلبات:</b> راجع الاسم والفرقة والتخصص ← <span class="ui">اعمل كود</span>.</li>
-    <li><b>للتفعيل:</b> <span class="ui">فعّل</span>. الطالب بيدخل لوحده، والكود بيوصله في إشعار. أو <span class="ui">واتساب</span> لو حابب تبعتهوله.</li>
-    <li><b>طلبات التعديل:</b> تحت الطلبات. <span class="ui">وافق</span> أو ارفض.</li>
-    <li><b>الطلاب:</b> بحث بالاسم، أو آخر 4 أرقام، أو الرقم كله، وفلاتر: الجروب، و«ما فتحش من شهر»، والموقوفين.</li>
-  </ol>
-  <p><b>صفحة الطالب:</b> ابعت الكود تاني، وعدد الأجهزة، والتحميل (زي المنصة، أو مفتوح، أو مقفول)، والجروب، وملاحظة ليك، وخروج من كل الأجهزة، وإيقاف، وحذف.</p>
-  <p class="tip">الأرقام بتظهرلك مخفية زي <span dir="ltr">010•••••234</span>، وزرار واتساب بيستخدم الرقم الكامل.</p>
-
-  <div class="shots"><figure class="shot"><div class="dev"><img src="../img/a2-requests.webp" alt="1. «اعمل كود» للطلب" width="585" height="1266" loading="lazy"></div><figcaption>1. «اعمل كود» للطلب</figcaption></figure><figure class="shot"><div class="dev"><img src="../img/a3-activate.webp" alt="2. «فعّل»، والطالب يدخل لوحده" width="585" height="1266" loading="lazy"></div><figcaption>2. «فعّل»، والطالب يدخل لوحده</figcaption></figure><figure class="shot"><div class="dev"><img src="../img/a4-list.webp" alt="دوّر بالاسم أو الرقم" width="585" height="1266" loading="lazy"></div><figcaption>دوّر بالاسم أو الرقم</figcaption></figure><figure class="shot"><div class="dev"><img src="../img/a5-sheet.webp" alt="صفحة الطالب" width="585" height="1266" loading="lazy"></div><figcaption>صفحة الطالب</figcaption></figure></div>
-
-  <h3>المواد</h3>
-  <ul>
-    <li><b>مادة جديدة:</b> الاسم، والترم، والتخصصات اللي بتشوفها. المادة من غير تخصصات بتبقى للفرقة كلها. وتقدر تضيف أسماء تانية للمادة، زي الاسم الإنجليزي.</li>
-    <li><b>جوه المادة:</b> التابات (المحاضرات والسكاشن مع أي تاب تضيفه)، والملفات: تغيير اسم، ونقل لمادة أو تاب تاني، ولينك فيديو، وترتيب، وحذف.</li>
-    <li><b>الحذف:</b> الملف بيروح سلة الدرايف، وينفع يرجع خلال 30 يوم.</li>
-  </ul>
-
-  <div class="shots"><figure class="shot"><div class="dev"><img src="../img/a6-content.webp" alt="«ارفع ملفات» أو «مادة جديدة»" width="585" height="1266" loading="lazy"></div><figcaption>«ارفع ملفات» أو «مادة جديدة»</figcaption></figure><figure class="shot"><div class="dev"><img src="../img/a7-subject.webp" alt="جوه المادة: التابات والملفات" width="585" height="1266" loading="lazy"></div><figcaption>جوه المادة: التابات والملفات</figcaption></figure></div>
-
-  <h3>رفع ملفات كتير مرة واحدة</h3>
-  <ol>
-    <li><span class="ui">ارفع ملفات</span> واختار الملفات.</li>
-    <li>المنصة بتقترح المادة والتاب لكل ملف من اسمه. مثلًا «محاضرة 3 ري بالتنقيط» بتروح لمادة الري ← المحاضرات.</li>
-    <li>راجع المجموعات. أي ملف اسمه مش مطابق بيتعلّم بالأحمر، ولازم تكتب <span class="ui">متأكد</span> مرة واحدة قبل الرفع.</li>
-    <li>الرفع بيكمّل في الخلفية، والشريط الصغير بيبيّن التقدّم. لو قفلت قبل ما يخلص، أول ما تفتح هيقولك تكمّل.</li>
-  </ol>
-  <p class="tip">اسم الملف لازم يكون فيه اسم المادة أو اسمها التاني، ونوع التاب: «محاضرة» أو «سكشن».</p>
-
-  <div class="shots"><figure class="shot"><div class="dev"><img src="../img/a8-upload.webp" alt="المنصة بتقترح مكان كل ملف" width="585" height="1266" loading="lazy"></div><figcaption>المنصة بتقترح مكان كل ملف</figcaption></figure><figure class="shot"><div class="dev"><img src="../img/a8b-upload.webp" alt="اللي مالوش مكان بيتعلّم بالأحمر" width="585" height="1266" loading="lazy"></div><figcaption>اللي مالوش مكان بيتعلّم بالأحمر</figcaption></figure></div>
-
-  <h3>الجروبات</h3>
-  <ul>
-    <li><span class="ui">المواد ← الجروبات</span>: اختار «الفرقة كلها» أو تخصص، واكتب العدد، مثلًا 20، وهتتعمل «جروب 1» لحد «جروب 20».</li>
-    <li>الطالب بيختار جروبه وهو بيطلب الكود. الفرقة اللي مالهاش جروبات ما بتظهرش فيها الخطوة دي.</li>
-    <li>تقدر تغيّر اسم الجروب أو تحذفه. ولو حذفته، طلابه بيفضلوا موجودين من غير جروب.</li>
-  </ul>
-
-  <div class="shots one"><figure class="shot"><div class="dev"><img src="../img/a9-groups.webp" alt="ضيف جروبات للفرقة أو للتخصص" width="585" height="1266" loading="lazy"></div><figcaption>ضيف جروبات للفرقة أو للتخصص</figcaption></figure></div>
-
-  <h3>المواعيد</h3>
-  <ul>
-    <li><b>تاسك، أو امتحان، أو ملاحظة:</b> على مادة، أو تاب، أو ملف، ومعاه الميعاد وطريقة التسليم.</li>
-    <li><b>إعلان للفرقة كلها:</b> ليه تاريخ انتهاء، والطالب بيشوفه مرة في الأول وبعدها يفضل شريط. الإعلان بيعمله أدمن الفرقة بس.</li>
-    <li>تعديل، وتمديد الميعاد، وحذف، من تاب المواعيد.</li>
-    <li>الطلاب بيوصلهم إشعار بالتاسك الجديد، وتذكير قبل الميعاد بيوم، والامتحان قبله بيومين وبيوم.</li>
-  </ul>
-
-  <div class="shots"><figure class="shot"><div class="dev"><img src="../img/a10-schedule.webp" alt="«إضافة» من تاب المواعيد" width="585" height="1266" loading="lazy"></div><figcaption>«إضافة» من تاب المواعيد</figcaption></figure><figure class="shot"><div class="dev"><img src="../img/a10b-kinds.webp" alt="اختار النوع" width="585" height="1266" loading="lazy"></div><figcaption>اختار النوع</figcaption></figure></div>
-
-  <h3>البلاغات</h3>
-  <p>البلاغ بيظهرلك في «محتاج منك» بعدد الطلبة ونوع المشكلة. افتح الملف، صلّحه، وبعدين <span class="ui">اتصلح</span>. لو حد بلّغ تاني، البلاغ بيرجع.</p>
-
-  <div class="shots one"><figure class="shot"><div class="dev"><img src="../img/a11-reports.webp" alt="صلّح الملف، وبعدين «اتصلح»" width="585" height="1266" loading="lazy"></div><figcaption>صلّح الملف، وبعدين «اتصلح»</figcaption></figure></div>
-
-  <h3>حسابي</h3>
-  <p>اسمك، ورقمك اللي الطلبة بيكلموك عليه في «تواصل معانا»، وكلمة السر. ولو إنت طالب كمان، اربط حسابك كطالب بالكود مرة واحدة، وافتحه من غير ما تخرج.</p>
-
-  <div class="shots one"><figure class="shot"><div class="dev"><img src="../img/a12-account.webp" alt="بياناتك وكلمة السر" width="585" height="1266" loading="lazy"></div><figcaption>بياناتك وكلمة السر</figcaption></figure></div>
-
+    <p class="who">بتدخل من <span class="ui">أدمن</span> في صفحة الدخول، باسم المستخدم والباسوورد، وأول مرة بتغيّر الباسوورد. وبتشوف اللي في مسؤوليتك بس: فرقة كاملة أو تخصص جوه فرقة.</p>
+    <h3 class="part">كل يوم</h3>
+    <article class="step">
+      <div class="txt"><span class="n">1</span><h4>محتاج منك</h4><p>أول حاجة في الرئيسية: طلبات الأكواد، وطلبات التعديل، والتفعيل، والبلاغات. دوس على أي واحدة تروح لها على طول.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/a1-home.webp" alt="رئيسية الأدمن" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <h3 class="part">الطلاب</h3>
+    <article class="step">
+      <div class="txt"><span class="n">2</span><h4>اعمل كود</h4><p>في <span class="ui">طلبات كود</span>: راجع الاسم والفرقة والتخصص، وبعدين <span class="ui">اعمل كود</span>.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/a2-requests.webp" alt="طلبات الكود" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <article class="step">
+      <div class="txt"><span class="n">3</span><h4>فعّل</h4><p>في <span class="ui">للتفعيل</span>: <span class="ui">فعّل</span>، والطالب يدخل لوحده من موبايله. <span class="ui">فعّل وابعت</span> لو عايز تبعتله الكود على واتساب كمان.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/a3-activate.webp" alt="التفعيل" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <article class="step">
+      <div class="txt"><span class="n">4</span><h4>دوّر على طالب</h4><p>بالاسم، أو آخر 4 أرقام، أو الرقم كله، وفيه فلاتر بالتخصص والجروب والحالة. الأرقام بتظهرلك مخفية.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/a4-list.webp" alt="قايمة الطلاب" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <article class="step">
+      <div class="txt"><span class="n">5</span><h4>صفحة الطالب</h4><p><span class="ui">التفاصيل</span>: ابعت الكود تاني، والجروب، وعدد الأجهزة، والتحميل، وخروج من كل أجهزته، وإيقاف، وحذف.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/a5-sheet.webp" alt="صفحة الطالب" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <h3 class="part">المواد</h3>
+    <article class="step">
+      <div class="txt"><span class="n">6</span><h4>مادة جديدة</h4><p><span class="ui">مادة جديدة</span>: الاسم، والترم، والتخصصات اللي هتشوفها. المادة من غير تخصصات بتبقى للفرقة كلها.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/a6-content.webp" alt="صفحة المواد" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <article class="step">
+      <div class="txt"><span class="n">7</span><h4>جوه المادة</h4><p>التابات والملفات: تغيير اسم، ونقل لمادة أو تاب تاني، ولينك فيديو، وترتيب، وحذف. المحذوف ينفع يرجع خلال 30 يوم.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/a7-subject.webp" alt="جوه المادة" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <article class="step two">
+      <div class="txt"><span class="n">8</span><h4>ارفع ملفات كتير</h4><p><span class="ui">ارفع ملفات</span> واختار الملفات. المنصة بتقترح المادة والتاب لكل ملف من اسمه، والملف اللي ملوش مكان بيتعلّم بالأحمر. الرفع بيكمّل في الخلفية.</p><p class="tip">اسم الملف لازم يكون فيه اسم المادة ونوعه، زي «محاضرة 8 تصميم نظم الري». وارفع من المنصة بس: الملف اللي يترفع على Drive على طول مش بيظهر للطلاب.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/a8-upload.webp" alt="الملفات واقتراح أماكنها" width="585" height="1266" loading="lazy"></div><div class="dev"><img src="../img/a8b-upload.webp" alt="ملف ملوش مكان" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <article class="step">
+      <div class="txt"><span class="n">9</span><h4>الجروبات</h4><p><span class="ui">المواد ← الجروبات</span>: اختار الفرقة كلها أو تخصص، واكتب العدد. الطالب بيختار جروبه وهو بيطلب الكود.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/a9-groups.webp" alt="الجروبات" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <h3 class="part">المواعيد والبلاغات</h3>
+    <article class="step two">
+      <div class="txt"><span class="n">10</span><h4>ضيف موعد</h4><p><span class="ui">إضافة</span> واختار: تاسك، أو امتحان، أو ملاحظة، أو إعلان. الطلاب يوصلهم إشعار، وتذكير قبل الميعاد.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/a10-schedule.webp" alt="المواعيد" width="585" height="1266" loading="lazy"></div><div class="dev"><img src="../img/a10b-kinds.webp" alt="اختيار النوع" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <article class="step">
+      <div class="txt"><span class="n">11</span><h4>البلاغات</h4><p>صلّح الملف، وبعدين <span class="ui">اتصلح</span>. لو حد بلّغ تاني، البلاغ يرجع.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/a11-reports.webp" alt="البلاغات" width="585" height="1266" loading="lazy"></div></div>
+    </article>
+    <article class="step">
+      <div class="txt"><span class="n">12</span><h4>حسابي</h4><p>اسمك، ورقمك اللي الطلاب بيكلموك عليه، وكلمة السر. ولو إنت طالب كمان، اربط حسابك كطالب بالكود مرة واحدة.</p></div>
+      <div class="pics"><div class="dev"><img src="../img/a12-account.webp" alt="حسابي" width="585" height="1266" loading="lazy"></div></div>
+    </article>
   </section>
-
   <section class="role" id="manager" data-role="manager">
-  <!-- ===================== Manager ===================== -->
-  <h2>مسؤول الأدمنز</h2>
-  <p class="who">مسؤول عن كلية كاملة، أو تخصص كامل جوه الكلية. صفحتك فيها مؤشرات اللي في مسؤوليتك، والأدمنز.</p>
-  <ol>
-    <li><span class="ui">أدمن جديد</span>: الاسم، واسم المستخدم، ورقم الموبايل.</li>
-    <li><b>مسؤول عن:</b> الفرقة (أو كل الفرق) والتخصص (أو كل التخصصات). ضيف أكتر من سطر لو هو مسؤول عن أكتر من حاجة.</li>
-    <li>هيطلعلك <b>باسوورد مؤقت</b>. <span class="ui">ابعت على واتساب</span> بيبعتله اسم المستخدم والباسوورد واللينك. وهو بيغيّره أول ما يدخل.</li>
-  </ol>
-  <ul>
-    <li><b>تعديل المسؤولية، والإيقاف والرجوع:</b> دوس على الأدمن. الموقوف بيخرج على طول، وسجله بيفضل.</li>
-    <li><b>نسي الباسوورد؟</b> <span class="ui">باسوورد جديد</span> وابعته على واتساب.</li>
-    <li>مسؤول التخصص بيضيف أدمنز لتخصصه بس.</li>
-  </ul>
-
+    <p class="who">مسؤول عن كلية كاملة أو تخصص جوه الكلية، وبتضيف أدمنز وتتابعهم. مسؤول التخصص بيضيف أدمنز لتخصصه بس.</p>
+    <h3 class="part">الأدمنز</h3>
+    <article class="step text">
+      <div class="txt"><span class="n">1</span><h4>أدمن جديد</h4><p><span class="ui">أدمن جديد</span>: الاسم، واسم المستخدم، ورقم الموبايل، وهو مسؤول عن إيه: فرقة كاملة أو تخصص جوه فرقة.</p></div>
+      
+    </article>
+    <article class="step text">
+      <div class="txt"><span class="n">2</span><h4>ابعتله الدخول</h4><p>هيطلعلك باسوورد مؤقت. <span class="ui">ابعت على واتساب</span> بيبعتله اسم المستخدم والباسوورد واللينك، وهو بيغيّره أول ما يدخل.</p></div>
+      
+    </article>
+    <article class="step text">
+      <div class="txt"><span class="n">3</span><h4>التعديل والإيقاف</h4><p>دوس على الأدمن: تعدّل مسؤوليته، أو توقفه وترجّعه، أو <span class="ui">باسوورد جديد</span> لو نسيه. الموقوف بيخرج على طول، وسجله بيفضل.</p></div>
+      
+    </article>
   </section>
-
-
 </main>
-
-<footer>
-  <div class="wrap"><a href="../">الصفحة الرئيسية</a> · <a href="../app/">ادخل المنصة</a></div>
-</footer>
+<footer><div class="wrap"><a href="../">الصفحة الرئيسية</a> · <a href="../app/">ادخل المنصة</a></div></footer>
 <script>
-  // One role at a time: the chosen card shows its guide (#student, #admin, #manager).
+  // One role at a time (#student, #admin, #manager); steps rise in as they scroll into view.
   (function () {
     var ids = ['student', 'admin', 'manager'];
     function show() {
-      var id = location.hash.slice(1);
-      if (ids.indexOf(id) < 0) id = 'student';
-      ids.forEach(function (r) {
-        document.getElementById(r).hidden = r !== id;
-        document.querySelector('[data-tab="' + r + '"]').setAttribute('aria-selected', r === id ? 'true' : 'false');
-      });
+      var id = location.hash.slice(1); if (ids.indexOf(id) < 0) id = 'student';
+      ids.forEach(function (r) { document.getElementById(r).hidden = r !== id; document.querySelector('[data-tab="' + r + '"]').setAttribute('aria-selected', r === id ? 'true' : 'false'); });
     }
     document.querySelectorAll('[data-tab]').forEach(function (a) {
-      a.addEventListener('click', function (e) {
-        e.preventDefault();
-        history.replaceState(null, '', '#' + a.dataset.tab);
-        show();
-        document.getElementById(a.dataset.tab).scrollIntoView({ behavior: 'smooth', block: 'start' });
-      });
+      a.addEventListener('click', function (e) { e.preventDefault(); history.replaceState(null, '', '#' + a.dataset.tab); show(); scrollTo({ top: 0, behavior: 'smooth' }); });
     });
-    window.addEventListener('hashchange', show);
-    show();
-  })();
-
-  // Pictures rise in as they scroll into view.
-  (function () {
+    addEventListener('hashchange', show); show();
     if (!('IntersectionObserver' in window)) return;
     document.documentElement.classList.add('js');
-    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -5% 0px' });
-    document.querySelectorAll('.shot').forEach(function (el) { io.observe(el); });
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -6% 0px' });
+    document.querySelectorAll('.step').forEach(function (el) { io.observe(el); });
   })();
 </script>
 </body>
